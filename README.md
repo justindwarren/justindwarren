@@ -2,7 +2,7 @@
 <a href="https://www.linkedin.com/in/justindwarren/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 Entry-level cybersecurity professional with a strong foundation in threat detection, incident response, risk 
-management, and a growing interest in cloud security. I gained hands-on experience through the UT Dallas Cybersecurity 
+management, and an interest in cloud security. I gained hands-on experience through the UT Dallas Cybersecurity 
 Bootcamp and earned my CompTIA Security+ certification, developing skills in SIEM tools, log analysis, and red and blue 
 team operations. With a background in data analysis and client services, I enjoy working with teams to strengthen security 
 and continuously grow my skills. 
